@@ -12,7 +12,7 @@
   say hello   :: sophiayrling@gmail.com
 ```
 
-  <p><i>making science feel a little more human</i></p>
+  <p>making science feel a little more human</p>
   <sub>english · 廣東話 · 普通話 · deutsch </sub>
 
 </div>
