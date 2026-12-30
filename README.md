@@ -7,7 +7,7 @@
 ```text
   player      :: sophia (hong kong 🇭🇰)
   main quest  :: wearable physiotherapy exoskeleton (RESTORE) & educational games (godot + unity)
-  side quests :: serving the community, writing poetry, playing music (piano/flute/guitar/bass), learning new languages, & badminton
+  side quests :: volunteering, writing, music (piano/flute/guitar/bass), & languages
   soundtrack  :: composing & looping synth melodies between builds
   say hello   :: sophiayrling@gmail.com
 ```
