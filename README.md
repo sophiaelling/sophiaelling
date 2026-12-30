@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="left">
 
-<!--
-**sophiaelling/sophiaelling** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  <h1>hi! i'm sophia</h1>
+  <h3><i>tinkering at the intersection of robotics, games & human health</i></h3>
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```text
+  player      :: sophia (hong kong 🇭🇰)
+  main quest  :: wearable physiotherapy exoskeleton (RESTORE) & educational games (godot + unity)
+  side quests :: serving the community, writing poetry, playing music (piano/flute/guitar/bass), learning new languages, & badminton
+  soundtrack  :: composing & looping synth melodies between builds
+  say hello   :: sophiayrling@gmail.com
+```
+
+  <p><i>making science feel a little more human</i></p>
+  <sub>english · 廣東話 · 普通話 · deutsch </sub>
+
+</div>
