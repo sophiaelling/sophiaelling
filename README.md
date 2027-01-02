@@ -1,6 +1,6 @@
 <div align="left">
 
-  <h1>hi! i'm sophia</h1>
+  <h1>hi! welcome to my little corner of the internet, i'm sophia</h1>
   <h3><i>tinkering at the intersection of robotics, games & human health</i></h3>
 
 
